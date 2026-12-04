@@ -169,6 +169,7 @@ Contributions are welcome!
 
 ### General
 
+- [cheatsheets](https://github.com/partrita/cheatsheets) - 94 printable cheat sheets for programming languages, data science and CLI tools, typeset in Typst and released as PDFs with the source.
 - [Data Thinking Report Template](https://github.com/onefact/datathinking.org-report-template) - A template for artificial intelligence whitepapers with collaborative bibliographies using Zotero.
 - [HSOS-PTP-Typst-Template](https://github.com/mst2k/HSOS-PTP-Typst-Template) - A German template for writing papers, overfitted for the Osnabrück University of Applied Sciences.
 - [INSA Typst Template](https://github.com/SkytAsul/INSA-Typst-Template) - A template for INSA (Institut National des Sciences Appliquées), a French public engineering school..
