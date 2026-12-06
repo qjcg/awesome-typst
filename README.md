@@ -143,6 +143,8 @@ Contributions are welcome!
 
 ### Office
 
+- [nbrain-typst-mena](https://github.com/NBrain-Studio/nbrain-typst-mena) - Bilingual Arabic RTL / English LTR tax invoice (Saudi ZATCA, Egypt ETA, UAE Peppol) and IEEE academic paper templates with automatic BiDi numeric/IBAN isolation.
+
 - [pptypst](https://github.com/Splines/pptypst) - Bring the power of Typst to PowerPoint.
 
 ### Programming
