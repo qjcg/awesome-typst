@@ -115,6 +115,7 @@ Contributions are welcome!
 
 ### Editor Integrations
 
+- [LabShelf](https://marketplace.visualstudio.com/items?itemName=LabShelf.labshelf) - A VS Code extension combining a paper library, computational notes and Typst/LaTeX writing, with citations that show why you cited a passage.
 - [SeniorMars/tree-sitter-typst](https://github.com/SeniorMars/tree-sitter-typst) - A TreeSitter parser for the Typst file format.
 - [Tinymist VS Code Extension](https://marketplace.visualstudio.com/items?itemName=myriad-dreamin.tinymist) - A VSCode extension for Tinymist integration.
 - [Tinymist](https://github.com/Myriad-Dreamin/tinymist) - A language server for Typst with integrations for Emacs, Helix, Neovim, Sublime Text, VSCode/VsCodium, and Zed.
