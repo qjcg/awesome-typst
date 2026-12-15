@@ -169,6 +169,7 @@ Contributions are welcome!
 
 ### General
 
+- [Autotouch Brief](https://github.com/Autotouch-AI/autotouch-brief) - B2B account research dossier and outbound sales brief template.
 - [Data Thinking Report Template](https://github.com/onefact/datathinking.org-report-template) - A template for artificial intelligence whitepapers with collaborative bibliographies using Zotero.
 - [HSOS-PTP-Typst-Template](https://github.com/mst2k/HSOS-PTP-Typst-Template) - A German template for writing papers, overfitted for the Osnabrück University of Applied Sciences.
 - [INSA Typst Template](https://github.com/SkytAsul/INSA-Typst-Template) - A template for INSA (Institut National des Sciences Appliquées), a French public engineering school..
