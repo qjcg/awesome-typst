@@ -321,6 +321,7 @@ Contributions are welcome!
 #### Chemistry
 
 - [alchemist](https://github.com/Typsium/alchemist) - Render skeletal formulas in a human-readable format using cetz.
+- [typed-smiles](https://github.com/GeronimoCastano/typed-smiles) - Render SMILES strings as 2D molecular diagrams and reaction schemes.
 - [typsium](https://github.com/Typsium/typsium) - Typeset chemical formulas and reactions.
 
 #### Engineering
