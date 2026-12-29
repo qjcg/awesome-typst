@@ -302,6 +302,7 @@ Contributions are welcome!
 ### Music
 
 - [conchord](https://github.com/sitandr/conchord) - Typst package to easily write lyrics with chords and generate colorful fretboard diagrams.
+- [typed-scores](https://github.com/GeronimoCastano/typed-scores) - Western music notation, engraved directly in Typst from compact event strings.
 - [typst-chords](https://github.com/ljgago/typst-chords) - A library to write song lyrics with chord diagrams in Typst.
 
 ### Plotting
