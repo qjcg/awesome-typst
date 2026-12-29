@@ -343,6 +343,7 @@ Contributions are welcome!
 
 <!--lint ignore awesome-spell-check-->
 - [physica](https://github.com/Leedehai/typst-physics) - A library for usual physics notations, e.g. vectors and vector fields, matrices, differentials, derivatives, Dirac brackets, tensors, isotopes, and digital signal sequences.
+- [typed-physics](https://github.com/GeronimoCastano/typed-physics) - Derive a mechanics figure, its free-body diagram, and the solution from one description.
 
 ##### Conferences
 
