@@ -280,6 +280,7 @@ Contributions are welcome!
 ### Graphics
 
 - [CeTZ](https://github.com/cetz-package/cetz) - A library for drawing with Typst, with an API inspired by TikZ and Processing. It comes with modules for drawing plots, graphs, and charts.
+- [typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - Draw data structures and algorithm steps, such as trees, heaps, graphs, and hash tables.
 - [typst-raytracer](https://github.com/SeniorMars/typst-raytracer) - Raytracer in Typst.
 
 ### Letters
