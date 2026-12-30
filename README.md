@@ -112,6 +112,7 @@ Contributions are welcome!
 - [Typesetter](https://typesetter.trowell.net/) - A minimalist, local-first Typst editor for Linux.
 - [typos](https://github.com/dailydaniel/typos) - A Typst-native note-taking system powered by Rust and Tauri with typed metadata, cross-references, backlinks, and knowledge graph visualization.
 - [qnote](https://github.com/Omibranch/qnote) - Minimal frameless notepad for Linux with Markdown support and PDF export via Typst, plus OCR and version history.
+- [LexPad](https://lexpad.nanzen.se/) - A local-first Android code, Markdown, and Typst editor with free `.typ` syntax highlighting and an optional on-demand offline Typst 0.15 compiler, live preview, and vector PDF export add-on.
 
 ### Editor Integrations
 
